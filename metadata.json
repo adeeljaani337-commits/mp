@@ -1,0 +1,6 @@
+{
+  "name": "Championship Cricket",
+  "description": "An advanced, AAA-quality offline 3D cricket game platform with realistic physics, career mode, tournaments, and a complete match engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
